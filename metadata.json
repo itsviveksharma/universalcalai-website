@@ -1,0 +1,7 @@
+{
+  "name": "Universal Cal Ai",
+  "description": "An AI-powered calculator generator that creates any calculator you need on demand. Just type or say what you need, like 'BMI calculator' or 'mortgage calculator', and get instant, accurate results. Features a clean, responsive interface and supports multi-lingual voice and text prompts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
